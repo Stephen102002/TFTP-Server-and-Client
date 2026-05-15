@@ -1,0 +1,40 @@
+NAME : Akhil T STEPHEN
+START_DATE : 20-01-2026
+END_DATE : 30-01-2026
+TITLE : TFTP Server and Client
+DESCRIPTION:
+This project implements a Trivial File Transfer Protocol (TFTP) client–server application using UDP socket programming.
+The server runs continuously in the background and supports multiple clients by forking a new child process for each 
+request, with communication handled through unique port numbers.This project allows user to select between GET and PUT
+operations, where GET is used to download files from the server and PUT is used to upload files to the server. The 
+implementation supports both octet mode, which transfers raw binary data without modification, and netascii mode, which
+performs ASCII text conversion to ensure interoperability between different systems.During file transfer, data is exchanged 
+in fixed-size blocks with acknowledgements to ensure successful transmission.
+
+SAMPLE INPUT & OUTPUT:
+CLIENT:-
+Enter the option
+1. Connect
+2. Put
+3. Get
+4. Mode
+5. Exit
+1
+Enter the ip address :127.0.0.1
+Enter the port number :6969
+Enter the option
+1. Connect
+2. Put
+3. Get
+4. Mode
+5. Exit
+2
+Enter the filename :sample.txt
+
+SERVER:-
+Waiting for a client to connect.....
+mode-> 2
+mode flag > 0
+file_name-> sample.txt
+TFTP Server listening on port 6969...
+Waiting for a client to connect.....
